@@ -20,6 +20,10 @@ export default defineConfig({
 					label: 'Reference',
 					items: [{ autogenerate: { directory: 'reference' } }],
 				},
+				{
+					label: 'About',
+					items: [{ label: 'About Us', slug: 'aboutpage' }],
+				},
 			],
 		}),
 	],
